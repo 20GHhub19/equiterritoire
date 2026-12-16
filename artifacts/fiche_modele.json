@@ -1,0 +1,235 @@
+{
+  "nom": "Equiterritoire – découpage de territoires équilibrés",
+  "versions": {
+    "algorithme": "kmeans-equilibre-v2",
+    "consigne_demande": "demande-v2",
+    "consigne_fiche": "fiche-V2"
+  },
+  "donnees": {
+    "source": "Ville de Montréal – Unités d'évaluation foncière (données ouvertes)",
+    "fichier_brut_date": "2026-11-13",
+    "zone": "Villeray (approx.)",
+    "adresses": 11170,
+    "portes": 37584,
+    "contenu": "bâtiments, adresses et nombre de logements publiés par la Ville ; aucune donnée sur les personnes"
+  },
+  "usage_prevu": "Proposer un découpage d'un quartier en territoires de taille comparable, à valider par le responsable des territoires.",
+  "usages_exclus": [
+    "attribution automatique sans validation humaine",
+    "toute donnée de visite ou sur les occupants",
+    "décision concernant une personne"
+  ],
+  "methode": "K-means sur coordonnées en mètres (EPSG:32188), pondéré par le nombre de portes, puis rééquilibrage (±25 %) ; référence : grille de carrés",
+  "taille_cible": 80,
+  "evaluation": [
+    {
+      "methode": "reference_grille",
+      "territoires": 405,
+      "portes_moyenne": 92.8,
+      "portes_min": 1,
+      "portes_max": 462,
+      "coef_variation": 0.618,
+      "part_a_25pct_de_la_cible": 0.294,
+      "rayon90_moyen_m": 58.0,
+      "ari_graines_moyen": null,
+      "ari_sous_echantillon": null
+    },
+    {
+      "methode": "kmeans_pondere",
+      "territoires": 470,
+      "portes_moyenne": 80.0,
+      "portes_min": 14,
+      "portes_max": 443,
+      "coef_variation": 0.484,
+      "part_a_25pct_de_la_cible": 0.634,
+      "rayon90_moyen_m": 49.0,
+      "ari_graines_moyen": 0.649,
+      "ari_sous_echantillon": 0.611
+    },
+    {
+      "methode": "kmeans_equilibre",
+      "territoires": 470,
+      "portes_moyenne": 80.0,
+      "portes_min": 14,
+      "portes_max": 443,
+      "coef_variation": 0.457,
+      "part_a_25pct_de_la_cible": 0.726,
+      "rayon90_moyen_m": 50.0,
+      "ari_graines_moyen": 0.633,
+      "ari_sous_echantillon": 0.599
+    }
+  ],
+  "sensibilite": [
+    {
+      "cible": 60,
+      "methode": "reference_grille",
+      "territoires": 521,
+      "portes_moyenne": 72.1,
+      "portes_min": 1,
+      "portes_max": 443,
+      "coef_variation": 0.673,
+      "part_a_25pct_de_la_cible": 0.307,
+      "rayon90_moyen_m": 49.0,
+      "ari_graines_moyen": null,
+      "ari_sous_echantillon": null
+    },
+    {
+      "cible": 60,
+      "methode": "kmeans_pondere",
+      "territoires": 627,
+      "portes_moyenne": 59.9,
+      "portes_min": 14,
+      "portes_max": 443,
+      "coef_variation": 0.572,
+      "part_a_25pct_de_la_cible": 0.593,
+      "rayon90_moyen_m": 40.0,
+      "ari_graines_moyen": 0.687,
+      "ari_sous_echantillon": 0.689
+    },
+    {
+      "cible": 60,
+      "methode": "kmeans_equilibre",
+      "territoires": 627,
+      "portes_moyenne": 59.9,
+      "portes_min": 14,
+      "portes_max": 443,
+      "coef_variation": 0.547,
+      "part_a_25pct_de_la_cible": 0.707,
+      "rayon90_moyen_m": 41.0,
+      "ari_graines_moyen": 0.673,
+      "ari_sous_echantillon": 0.671
+    },
+    {
+      "cible": 80,
+      "methode": "reference_grille",
+      "territoires": 405,
+      "portes_moyenne": 92.8,
+      "portes_min": 1,
+      "portes_max": 462,
+      "coef_variation": 0.618,
+      "part_a_25pct_de_la_cible": 0.294,
+      "rayon90_moyen_m": 58.0,
+      "ari_graines_moyen": null,
+      "ari_sous_echantillon": null
+    },
+    {
+      "cible": 80,
+      "methode": "kmeans_pondere",
+      "territoires": 470,
+      "portes_moyenne": 80.0,
+      "portes_min": 14,
+      "portes_max": 443,
+      "coef_variation": 0.484,
+      "part_a_25pct_de_la_cible": 0.634,
+      "rayon90_moyen_m": 49.0,
+      "ari_graines_moyen": 0.649,
+      "ari_sous_echantillon": 0.611
+    },
+    {
+      "cible": 80,
+      "methode": "kmeans_equilibre",
+      "territoires": 470,
+      "portes_moyenne": 80.0,
+      "portes_min": 14,
+      "portes_max": 443,
+      "coef_variation": 0.457,
+      "part_a_25pct_de_la_cible": 0.726,
+      "rayon90_moyen_m": 50.0,
+      "ari_graines_moyen": 0.633,
+      "ari_sous_echantillon": 0.599
+    },
+    {
+      "cible": 120,
+      "methode": "reference_grille",
+      "territoires": 275,
+      "portes_moyenne": 136.7,
+      "portes_min": 1,
+      "portes_max": 567,
+      "coef_variation": 0.569,
+      "part_a_25pct_de_la_cible": 0.269,
+      "rayon90_moyen_m": 72.0,
+      "ari_graines_moyen": null,
+      "ari_sous_echantillon": null
+    },
+    {
+      "cible": 120,
+      "methode": "kmeans_pondere",
+      "territoires": 314,
+      "portes_moyenne": 119.7,
+      "portes_min": 27,
+      "portes_max": 443,
+      "coef_variation": 0.393,
+      "part_a_25pct_de_la_cible": 0.646,
+      "rayon90_moyen_m": 63.0,
+      "ari_graines_moyen": 0.632,
+      "ari_sous_echantillon": 0.599
+    },
+    {
+      "cible": 120,
+      "methode": "kmeans_equilibre",
+      "territoires": 314,
+      "portes_moyenne": 119.7,
+      "portes_min": 27,
+      "portes_max": 443,
+      "coef_variation": 0.351,
+      "part_a_25pct_de_la_cible": 0.787,
+      "rayon90_moyen_m": 64.0,
+      "ari_graines_moyen": 0.623,
+      "ari_sous_echantillon": 0.581
+    }
+  ],
+  "limites": [
+    "distances à vol d'oiseau, pas de distance à pied réelle",
+    "grandes artères et voies ferrées non traitées comme frontières",
+    "unités sans logement déclaré exclues",
+    "zone rectangulaire approximative",
+    "plusieurs découpages possibles (stabilité moyenne) : la décision finale reste humaine"
+  ],
+  "environnement": {
+    "python": "3.14.4"
+  },
+  "incertitude": [
+    {
+      "analyse": "10 graines (K-means équilibré)",
+      "mesure": "part_a_25pct_de_la_cible",
+      "moyenne": 0.737,
+      "ic95_bas": 0.726,
+      "ic95_haut": 0.753
+    },
+    {
+      "analyse": "10 graines (K-means équilibré)",
+      "mesure": "coef_variation",
+      "moyenne": 0.453,
+      "ic95_bas": 0.448,
+      "ic95_haut": 0.459
+    },
+    {
+      "analyse": "10 graines (K-means équilibré)",
+      "mesure": "rayon90_moyen_m",
+      "moyenne": 49.7,
+      "ic95_bas": 49.0,
+      "ic95_haut": 50.0
+    },
+    {
+      "analyse": "écart apparié équilibré − grille (30 sous-échantillons)",
+      "mesure": "part_a_25pct_de_la_cible",
+      "moyenne": 0.422,
+      "ic95_bas": 0.389,
+      "ic95_haut": 0.464
+    },
+    {
+      "analyse": "écart apparié équilibré − grille (30 sous-échantillons)",
+      "mesure": "coef_variation",
+      "moyenne": -0.164,
+      "ic95_bas": -0.193,
+      "ic95_haut": -0.124
+    },
+    {
+      "analyse": "écart apparié équilibré − grille (30 sous-échantillons)",
+      "mesure": "rayon90_moyen_m",
+      "moyenne": -7.933,
+      "ic95_bas": -9.0,
+      "ic95_haut": -7.0
+    }
+  ]
+}

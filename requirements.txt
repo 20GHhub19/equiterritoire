@@ -1,0 +1,2 @@
+# Installation complète (projet + outils) : pip install -r requirements.txt
+-e .[dev]

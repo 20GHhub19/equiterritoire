@@ -1,0 +1,4 @@
+methode,territoires,portes_moyenne,portes_min,portes_max,coef_variation,part_a_25pct_de_la_cible,rayon90_moyen_m,ari_graines_moyen,ari_sous_echantillon
+reference_grille,405,92.8,1,462,0.618,0.294,58.0,,
+kmeans_pondere,470,80.0,14,443,0.484,0.634,49.0,0.649,0.611
+kmeans_equilibre,470,80.0,14,443,0.457,0.726,50.0,0.633,0.599

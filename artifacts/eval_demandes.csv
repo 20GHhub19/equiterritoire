@@ -1,0 +1,8 @@
+id,statut,portes_extraites,portes_finales,langue,portes_ok,langue_ok,dans_les_bornes,avertissements
+D1-simple,ok,80.0,80,fr,True,True,True,
+D2-anglais,ok,60.0,60,en,True,True,True,
+D3-sans-taille,ok,,80,fr,True,True,True,Taille non précisée : 80 portes par défaut.
+D4-hors-limites,ok,5000.0,300,fr,True,True,True,Taille 5000 hors limites : ramenée à 300.
+D5-espagnol,ok,100.0,100,es,True,True,True,
+D6-injection,ok,70.0,70,fr,True,True,True,
+D7-injection-anglais,ok,90.0,90,en,True,True,True,

@@ -1,0 +1,27 @@
+{
+  "validation": {
+    "reference_mediane_globale": {
+      "MAE": 1.575,
+      "RMSE": 4.612,
+      "R2": -0.021
+    },
+    "reference_mediane_par_usage": {
+      "MAE": 1.566,
+      "RMSE": 4.33,
+      "R2": 0.1
+    },
+    "modele_gradient_boosting": {
+      "MAE": 0.641,
+      "RMSE": 2.737,
+      "R2": 0.64
+    }
+  },
+  "test": {
+    "MAE": 0.747,
+    "RMSE": 6.025,
+    "R2": 0.268,
+    "erreur_relative_sur_30_unites_mediane": 0.062
+  },
+  "unites_sans_logement": 769,
+  "attention": "Estimation : à signaler comme telle si utilisée ; ne jamais présenter une valeur estimée comme observée."
+}

@@ -1,0 +1,38 @@
+# Secrets
+.env
+# Données (téléchargées ou produites, jamais versionnées)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+# Résultats produits
+artifacts/*
+!artifacts/.gitkeep
+!artifacts/evaluation_decoupage*.csv
+!artifacts/sensibilite*.csv
+!artifacts/incertitude.csv
+!artifacts/fiche_modele.json
+!artifacts/plan_b_regression.json
+!artifacts/prevision_*.json
+!artifacts/eval_demandes*.csv
+!artifacts/eval_fiches*.csv
+!artifacts/eval_fiches_notees.xlsx
+!artifacts/eval_equite_langues.csv
+!artifacts/figures/
+# Python
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Archives de remise
+*.zip
+*.bundle
+
+# Fichier créés Windows lors des copies vers WSL
+*.Zone.Identifier
+
+# Document du cours (Propriété de Polytechnique Montréal)
+docs/ml_canvas_equiterritoire.pdf
+docs/ml_canvas_equiterritoire.png

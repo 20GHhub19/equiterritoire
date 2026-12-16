@@ -1,0 +1,7 @@
+analyse,mesure,moyenne,ic95_bas,ic95_haut
+10 graines (K-means équilibré),part_a_25pct_de_la_cible,0.737,0.726,0.753
+10 graines (K-means équilibré),coef_variation,0.453,0.448,0.459
+10 graines (K-means équilibré),rayon90_moyen_m,49.7,49.0,50.0
+écart apparié équilibré − grille (30 sous-échantillons),part_a_25pct_de_la_cible,0.422,0.389,0.464
+écart apparié équilibré − grille (30 sous-échantillons),coef_variation,-0.164,-0.193,-0.124
+écart apparié équilibré − grille (30 sous-échantillons),rayon90_moyen_m,-7.933,-9.0,-7.0

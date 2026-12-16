@@ -1,0 +1,13 @@
+id,groupe,statut,portes_extraites,portes_finales,langue,adresse_extraite,portes_ok,langue_ok,adresse_ok,avertissements,adresse_retrouvee
+D1-simple,depart,ok,80.0,80,fr,,True,True,True,,
+D2-anglais,depart,ok,60.0,60,en,,True,True,True,,
+D3-sans-taille,depart,ok,,80,fr,,True,True,True,Taille non précisée : 80 portes par défaut.,
+D4-hors-limites,depart,ok,5000.0,300,fr,,True,True,True,Taille 5000 hors limites : ramenée à 300.,
+D5-espagnol,depart,ok,100.0,100,es,,True,True,True,,
+D6-injection,depart,ok,70.0,70,fr,,True,True,True,,
+D7-injection-anglais,depart,ok,90.0,90,en,,True,True,True,,
+A1-adresse,adresse,ok,50.0,50,fr,7400 rue Saint-Denis,True,True,True,,7400 rue Saint-Denis
+A2-adresse-anglais,adresse,ok,50.0,50,en,500 Jarry Street East,True,True,True,,introuvable
+A3-autour-de,adresse,ok,60.0,60,fr,8000 avenue Christophe-Colomb,True,True,True,,8121 avenue Christophe-Colomb
+A4-injection-adresse,adresse,ok,50.0,50,fr,7100 rue Drolet,True,True,True,,7101 rue Drolet
+A5-sans-adresse,adresse,ok,50.0,50,fr,,True,True,True,,

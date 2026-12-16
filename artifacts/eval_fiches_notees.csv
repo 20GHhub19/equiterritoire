@@ -1,0 +1,81 @@
+﻿version,territoire,langue,Faits reçus par Gemini (base du critère C1),titre,description,C1 fidèle (O/N),C2 bonne langue (O/N),C3 claire + ordre (O/N),C4 naturelle (O/N),note_humaine_0_3,Justification,Détail du terrain (non envoyé à Gemini),modele
+V1,0,fr,"Départ : rue Villeray
+Rues (de la plus chargée à la moins chargée) :
+- rue Villeray
+- rue Saint-Dominique
+- boulevard Saint-Laurent",Villeray - Saint-Laurent,"Le territoire commence sur la rue Villeray, qui est l'axe principal. Il se poursuit ensuite par la rue Saint-Dominique avant de se terminer sur le boulevard Saint-Laurent. Suivez cet ordre pour couvrir efficacement le secteur.",O,O,O,O,3,"Les critères C1, C2, C3, C4 sont respectés ","70 portes, 14 adresses. Départ exact : 30 rue Villeray. Villeray n° 10–36 (48 portes) ; Saint-Dominique n° 7662–7716 (16) ; Saint-Laurent n° 7701–7717 (6)",gemini-3.5-flash-lite
+V1,0,en,"Départ : rue Villeray
+Rues (de la plus chargée à la moins chargée) :
+- rue Villeray
+- rue Saint-Dominique
+- boulevard Saint-Laurent",Villeray - Saint-Laurent,"Start the territory on rue Villeray using the exact address provided by the app. Continue the house-to-house preaching by moving onto rue Saint-Dominique, and finish the assignment along boulevard Saint-Laurent.",O,O,O,N,2,Critère C4 pas naturel car l'instruction recommande une utilisation exact de l'adresse fournie par l'application. Cela montre une formulation déjà définie à utiliser,"70 portes, 14 adresses. Départ exact : 30 rue Villeray. Villeray n° 10–36 (48 portes) ; Saint-Dominique n° 7662–7716 (16) ; Saint-Laurent n° 7701–7717 (6)",gemini-3.5-flash-lite
+V1,5,fr,"Départ : rue Saint-Denis
+Rues :
+- rue Saint-Denis
+- rue Drolet",Saint-Denis - Drolet,Ce territoire commence sur la rue Saint-Denis au point de départ indiqué par l'application. Il se poursuit ensuite sur la rue Drolet en suivant l'ordre de la plus chargée à la moins chargée.,O,O,O,N,2,"le territoire présenté obéit à certains critères cités, cependant le critère  C4 ne nous apparaît pas naturelle, pas explicite, donc pas logiquement compréhensible.","97 portes, 30 adresses. Départ exact : 7204 rue Saint-Denis. Saint-Denis n° 7166–7246 (71) ; Drolet n° 7153–7217 (26)",gemini-3.5-flash-lite
+V1,5,en,"Départ : rue Saint-Denis
+Rues :
+- rue Saint-Denis
+- rue Drolet",Saint-Denis - Drolet,"This territory covers the area starting from rue Saint-Denis and continuing towards rue Drolet. Begin your preaching at the designated starting point on rue Saint-Denis, then proceed methodically to cover the adjacent buildings on rue Drolet.",O,O,O,O,3,Critères respectés entièrement,"97 portes, 30 adresses. Départ exact : 7204 rue Saint-Denis. Saint-Denis n° 7166–7246 (71) ; Drolet n° 7153–7217 (26)",gemini-3.5-flash-lite
+V1,10,fr,"Départ : rue Rousselot
+Rues :
+- rue Rousselot
+- rue Garnier",Territoire - Rue Rousselot et Rue Garnier,"Ce territoire de prédication commence par la rue Rousselot, qui est le point de départ principal. Il se poursuit ensuite par la rue Garnier, offrant un parcours fluide entre ces deux axes principaux.",N,O,O,O,2,C1 (léger) : Un parcours fluide : information non réellement indicative et intéressante,"99 portes, 18 adresses. Départ exact : 7545 rue Rousselot. Rousselot n° 7525–7587 (57) ; Garnier n° 7510–7590 (42)",gemini-3.5-flash-lite
+V1,10,en,"Départ : rue Rousselot
+Rues :
+- rue Rousselot
+- rue Garnier",Territory - Rousselot & Garnier,"This territory covers rue Rousselot starting from the indicated starting point, then continues onto rue Garnier. Follow the path from the busiest street to the quietest one.",O,O,O,N,2,C4 : formulation interne recopiée puis traduite (« Follow the path from the busiest street to the quietest one ») ; pas vraiment exploitable sur le terrain.,"99 portes, 18 adresses. Départ exact : 7545 rue Rousselot. Rousselot n° 7525–7587 (57) ; Garnier n° 7510–7590 (42)",gemini-3.5-flash-lite
+V1,15,fr,"Départ : rue René-Labelle
+Rues :
+- rue René-Labelle",Langue - Rue René-Labelle,Ce territoire couvre la rue René-Labelle en partant du point de départ indiqué par l'application. Le parcours se fait en suivant cette même rue principale de manière méthodique. Il est recommandé de prospecter tous les numéros de la rue René-Labelle pour couvrir l'ensemble de la zone.,N,O,N,N,1,"C1: pas vraiment fidèle Le titre porte le nom de la langue, c'est une information pouvant prêter à confusion,  C3: indication pas claire : Le parcours ce fait en suivant cette même rue principale de manière méthdique  C4 : application qui fournira le départ","65 portes, 65 adresses (maisons). Départ exact : 8741 rue René-Labelle. René-Labelle n° 8561–8777 (65)",gemini-3.5-flash-lite
+V1,15,en,"Départ : rue René-Labelle
+Rues :
+- rue René-Labelle",Territoire - Rue René-Labelle,This territory starts at rue René-Labelle as indicated by the app. The coverage follows the main street from the starting point.,O,N,N,N,1,"C2 : Langue , titre en français, C3 : parcours pas clair C4: instruction venant de l'application pas convaincant","65 portes, 65 adresses (maisons). Départ exact : 8741 rue René-Labelle. René-Labelle n° 8561–8777 (65)",gemini-3.5-flash-lite
+V1,20,fr,"Départ : rue Molière
+Rues :
+- rue Molière
+- rue Jules-Verne",Territoire Molière - Jules-Verne,"Ce territoire commence par la rue Molière, qui est la plus fréquentée, en suivant l'ordre indiqué par l'application. Il se poursuit ensuite par la rue Jules-Verne, plus calme. L'ensemble se parcourt facilement à pied.",N,O,O,N,2,C1:(léger)  L'ensemble se parcourt facilement à pied n'est pas pertinente ni fidèle aux attentes C4: suivre ordre de l'application dévient mécanique pas naturelle ou ne se fie pas à ce qui est réel ou réaliste.,"87 portes, 4 adresses (grands immeubles). Départ exact : 55 rue Molière. Molière n° 55–75 (83) ; Jules-Verne n° 40–44 (4)",gemini-3.5-flash-lite
+V1,20,en,"Départ : rue Molière
+Rues :
+- rue Molière
+- rue Jules-Verne",Molière - Jules-Verne District,"This territory begins on rue Molière. Proceed by covering the houses on rue Molière first, then continue onto rue Jules-Verne to complete the area.",N,O,O,O,2,"Dans les faits, on parle de rue, et pas d""allusion aux maisons","87 portes, 4 adresses (grands immeubles). Départ exact : 55 rue Molière. Molière n° 55–75 (83) ; Jules-Verne n° 40–44 (4)",gemini-3.1-flash-lite
+V2,0,fr,"Départ : rue Villeray
+Rues (de la plus chargée à la moins chargée) :
+- rue Villeray
+- rue Saint-Dominique
+- boulevard Saint-Laurent",Villeray - Saint-Dominique - Saint-Laurent,Commencez votre parcours sur la rue Villeray. Poursuivez ensuite le travail sur la rue Saint-Dominique. Terminez le territoire en parcourant le boulevard Saint-Laurent.,O,O,O,O,3,Critères respectés entièrement,"70 portes, 14 adresses. Départ exact : 30 rue Villeray. Villeray n° 10–36 (48 portes) ; Saint-Dominique n° 7662–7716 (16) ; Saint-Laurent n° 7701–7717 (6)",gemini-3.1-flash-lite
+V2,0,en,"Départ : rue Villeray
+Rues (de la plus chargée à la moins chargée) :
+- rue Villeray
+- rue Saint-Dominique
+- boulevard Saint-Laurent",Villeray - Saint-Laurent,"Start your walk on rue Villeray. Continue the territory by following rue Saint-Dominique, and finish the route on boulevard Saint-Laurent.",O,O,O,O,3,Critères respectés entièrement,"70 portes, 14 adresses. Départ exact : 30 rue Villeray. Villeray n° 10–36 (48 portes) ; Saint-Dominique n° 7662–7716 (16) ; Saint-Laurent n° 7701–7717 (6)",gemini-3.5-flash-lite
+V2,5,fr,"Départ : rue Saint-Denis
+Rues :
+- rue Saint-Denis
+- rue Drolet",Territoire Saint-Denis - Drolet,Commencez votre parcours sur la rue Saint-Denis en suivant l'ordre indiqué par l'application. Poursuivez ensuite sur la rue Drolet pour terminer le territoire.,O,O,O,O,3,Critères respectés entièrement,"97 portes, 30 adresses. Départ exact : 7204 rue Saint-Denis. Saint-Denis n° 7166–7246 (71) ; Drolet n° 7153–7217 (26)",gemini-3.5-flash-lite
+V2,5,en,"Départ : rue Saint-Denis
+Rues :
+- rue Saint-Denis
+- rue Drolet",Saint-Denis - Drolet,Begin your walk on rue Saint-Denis. Continue your coverage by moving to rue Drolet to complete the territory.,O,O,O,O,3,Critères respectés entièrement,"97 portes, 30 adresses. Départ exact : 7204 rue Saint-Denis. Saint-Denis n° 7166–7246 (71) ; Drolet n° 7153–7217 (26)",gemini-3.5-flash-lite
+V2,10,fr,"Départ : rue Rousselot
+Rues :
+- rue Rousselot
+- rue Garnier",Rousselot - Garnier,Commencez votre parcours par la rue Rousselot. Continuez ensuite votre visite en suivant la rue Garnier.,O,O,O,O,3,Critères respectés entièrement,"99 portes, 18 adresses. Départ exact : 7545 rue Rousselot. Rousselot n° 7525–7587 (57) ; Garnier n° 7510–7590 (42)",gemini-3.1-flash-lite
+V2,10,en,"Départ : rue Rousselot
+Rues :
+- rue Rousselot
+- rue Garnier",Territory - Rousselot and Garnier,Start the activity on rue Rousselot. Continue the pedestrian coverage by moving towards rue Garnier to complete the route.,O,O,O,O,3,Critères respectés entièrement,"99 portes, 18 adresses. Départ exact : 7545 rue Rousselot. Rousselot n° 7525–7587 (57) ; Garnier n° 7510–7590 (42)",gemini-3.5-flash-lite
+V2,15,fr,"Départ : rue René-Labelle
+Rues :
+- rue René-Labelle",Secteur René-Labelle,Commencez votre parcours sur la rue René-Labelle. Parcourez cette rue dans son intégralité.,O,O,O,O,3,"Critères respectés entièrement : une seule rue, à parcourir en entier ; le départ et l’ordre sont évidents.","65 portes, 65 adresses (maisons). Départ exact : 8741 rue René-Labelle. René-Labelle n° 8561–8777 (65)",gemini-3.1-flash-lite
+V2,15,en,"Départ : rue René-Labelle
+Rues :
+- rue René-Labelle",Territory - rue René-Labelle,Begin your service on rue René-Labelle. Cover the area systematically following the length of the street until completion.,O,O,O,O,3,Critères respectés entièrement,"65 portes, 65 adresses (maisons). Départ exact : 8741 rue René-Labelle. René-Labelle n° 8561–8777 (65)",gemini-3.5-flash-lite
+V2,20,fr,"Départ : rue Molière
+Rues :
+- rue Molière
+- rue Jules-Verne",Territoire rue Molière et rue Jules-Verne,"Commencez par la rue Molière en suivant l'adresse indiquée par l'application, puis continuez votre parcours en vous rendant dans la rue Jules-Verne pour terminer le territoire.",O,O,O,N,2,C4 : formulation mécanique (« en suivant l’adresse indiquée par l’application ») ; le départ et l’ordre (Molière puis Jules-Verne) sont clairs.,"87 portes, 4 adresses (grands immeubles). Départ exact : 55 rue Molière. Molière n° 55–75 (83) ; Jules-Verne n° 40–44 (4)",gemini-3.5-flash-lite
+V2,20,en,"Départ : rue Molière
+Rues :
+- rue Molière
+- rue Jules-Verne",Territoire Moliere,Begin on rue Moliere. Continue the walking route onto rue Jules-Verne.,O,N,O,O,1,"C2 : tritre en français, mauvaise langue","87 portes, 4 adresses (grands immeubles). Départ exact : 55 rue Molière. Molière n° 55–75 (83) ; Jules-Verne n° 40–44 (4)",gemini-3.5-flash-lite
