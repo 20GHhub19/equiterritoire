@@ -2,7 +2,7 @@
 .env
 # Données (téléchargées ou produites, jamais versionnées)
 data/raw/*
-data/processed/*
+!data/processed/*
 !data/raw/.gitkeep
 !data/processed/.gitkeep
 # Résultats produits

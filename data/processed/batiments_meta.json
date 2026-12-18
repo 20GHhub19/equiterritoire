@@ -1,0 +1,19 @@
+{
+  "source": "Ville de Montréal – Unités d'évaluation foncière (données ouvertes)",
+  "fichier_brut_date": "2026-11-13",
+  "zone": "Villeray (approx.)",
+  "bbox": [
+    -73.64,
+    45.536,
+    -73.606,
+    45.556
+  ],
+  "rapport": {
+    "unites_lues": 14515,
+    "logement_manquant": 769,
+    "unites_residentielles": 13746,
+    "adresses": 11170,
+    "portes_total": 37584,
+    "portes_par_adresse_mediane": 2.0
+  }
+}

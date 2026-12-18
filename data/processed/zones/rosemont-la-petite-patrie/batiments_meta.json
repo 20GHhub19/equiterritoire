@@ -1,0 +1,20 @@
+{
+  "source": "Ville de Montréal – Unités d'évaluation foncière (données ouvertes)",
+  "fichier_brut_date": "2026-11-22",
+  "zone": "Rosemont-La Petite-Patrie",
+  "bbox": [
+    -73.62152661875815,
+    45.52562479973603,
+    -73.54898681227014,
+    45.5819261658976
+  ],
+  "limites": "officielles (limites administratives)",
+  "rapport": {
+    "unites_lues": 32595,
+    "logement_manquant": 1646,
+    "unites_residentielles": 30949,
+    "adresses": 23542,
+    "portes_total": 82996,
+    "portes_par_adresse_mediane": 2.0
+  }
+}
